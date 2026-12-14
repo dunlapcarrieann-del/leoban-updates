@@ -1,0 +1,16 @@
+{
+  "version": "2.1.0",
+  "publishedDate": "2026-12-14",
+  "downloadUrl": "",
+  "announcements": [
+    {
+      "id": "welcome-21",
+      "title": "Welcome to Leoban Launch 2.1",
+      "body": "Your startup planner now has a release center and a simpler way to move your workspace between devices.",
+      "kind": "release"
+    }
+  ],
+  "appStoreUrl": "",
+  "productReleaseSignupUrl": "",
+  "earlyAdopterSignupUrl": ""
+}
